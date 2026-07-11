@@ -9,15 +9,34 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: "Kenesis",
+    description:
+    "Control physical robots through natural hand gestures using AR glasses.",
+    link: "https://github.com/KushalPraja/kenesis",
+    preview: "/projects/kenesis.png",
+    type: "image",
+  },
+  {
+    title: "GbEmu",
+    description:
+      "A pure C++ Game Boy emulator with CPU, PPU, APU, input, and cartridge support.",
+    link: "https://github.com/KushalPraja/gb_emu",
+    preview:
+      "https://github.com/user-attachments/assets/24fe8c49-2806-4dd5-a6ac-22cb782a0faa",
+    type: "image",
+  },
+  {
     title: "Rendr",
-    description: "Agentic 3D design system that converts natural language into manufacturable CAD models.",
+    description:
+      "Agentic 3D design system that converts natural language into manufacturable CAD models.",
     link: "https://devpost.com/software/rendr",
     preview: "/projects/rendr.mp4",
     type: "video",
   },
   {
     title: "Persona",
-    description: "Tool for building AI-powered Q&A product support agents with one-click deployment.",
+    description:
+      "Tool for building AI-powered Q&A product support agents with one-click deployment.",
     link: "https://github.com/KushalPraja/persona",
     preview: "/projects/persona.thumb.mp4",
     poster: "/projects/persona.poster.jpg",
@@ -25,7 +44,8 @@ export const projects: Project[] = [
   },
   {
     title: "GreenLens",
-    description: "Using AI to help users make environmentally conscious decisions. GenAI Genesis 2025 winner.",
+    description:
+      "Using AI to help users make environmentally conscious decisions. GenAI Genesis 2025 winner.",
     link: "https://github.com/KushalPraja/greenlens",
     preview: "/projects/greenlens.thumb.mp4",
     poster: "/projects/greenlens.poster.jpg",
@@ -40,7 +60,8 @@ export const projects: Project[] = [
   },
   {
     title: "Thorem",
-    description: "A tool that uses AI to convert handwritten text and equations to LaTeX.",
+    description:
+      "A tool that uses AI to convert handwritten text and equations to LaTeX.",
     link: "https://github.com/KushalPraja/thorem",
     preview: "/projects/thorem.thumb.mp4",
     poster: "/projects/thorem.poster.jpg",
@@ -48,14 +69,16 @@ export const projects: Project[] = [
   },
   {
     title: "Orb Recorder",
-    description: "An opinionated screen recorder for recording beautiful demo videos.",
+    description:
+      "An opinionated screen recorder for recording beautiful demo videos.",
     link: "https://github.com/KushalPraja/orb_recorder",
     preview: "/projects/orb.mp4",
     type: "video",
   },
   {
     title: "pg3d",
-    description: "Simple 3D rasterization engine with interactive movement, built in Pygame.",
+    description:
+      "Simple 3D rasterization engine with interactive movement, built in Pygame.",
     link: "https://github.com/KushalPraja/pg3d",
     preview: "/projects/pg3d.png",
     type: "image",
@@ -66,13 +89,6 @@ export const projects: Project[] = [
     link: "https://github.com/KushalPraja/particle_sim",
     preview: "/projects/particle_sim.mp4",
     type: "video",
-  },
-  {
-    title: "Kenesis",
-    description: "Control physical robots through natural hand gestures using AR glasses.",
-    link: "https://github.com/KushalPraja/kenesis",
-    preview: "/projects/kenesis.png",
-    type: "image",
   },
   {
     title: "Soundwave",

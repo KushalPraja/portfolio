@@ -87,7 +87,7 @@ export default {
   			}
   		},
   		animation: {
-  			caret: 'caret 1.1s step-end infinite',
+  			caret: 'caret 1.5s step-end infinite',
   			'accordion-down': 'accordion-down 0.2s ease-out',
   			'accordion-up': 'accordion-up 0.2s ease-out'
   		}

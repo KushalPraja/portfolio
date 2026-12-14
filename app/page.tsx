@@ -34,11 +34,6 @@ export default function Home() {
             <FloatingKnot className="mb-2" />
             <Typewriter
               text="hi, i'm kushal"
-              speed={120}
-              outro={[
-                { text: "...", erase: true },
-                { text: " :)", erase: true },
-              ]}
               className={`text-3xl font-bold tracking-tight ${textPrimary}`}
             />
           </div>

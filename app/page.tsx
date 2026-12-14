@@ -47,10 +47,14 @@ export default function Home() {
 
           <p className={`text-base leading-relaxed ${textSecondary}`}>
             previously interned at{" "}
+            <a href="https://www.magnetforensics.com/" target="_blank" rel="noopener noreferrer" className={`${textPrimary} ${accentHover} transition-colors duration-200 animate-underline`}>
+              Magnet Forensics
+            </a>
+            ,{" "}
             <a href="https://kaimaging.com/" target="_blank" rel="noopener noreferrer" className={`${textPrimary} ${accentHover} transition-colors duration-200 animate-underline`}>
               KA Imaging
             </a>
-            {" "}and{" "}
+            ,{" "}and{" "}
             <a href="https://levantalabs.com/" target="_blank" rel="noopener noreferrer" className={`${textPrimary} ${accentHover} transition-colors duration-200 animate-underline`}>
               Levanta Labs
             </a>.

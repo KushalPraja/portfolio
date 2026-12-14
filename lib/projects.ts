@@ -21,16 +21,17 @@ export const projects: Project[] = [
     description:
       "A pure C++ Game Boy emulator with CPU, PPU, APU, input, and cartridge support.",
     link: "https://github.com/KushalPraja/gb_emu",
-    preview:
-      "https://github.com/user-attachments/assets/24fe8c49-2806-4dd5-a6ac-22cb782a0faa",
-    type: "image",
+    preview: "/projects/gbemu.thumb.mp4",
+    poster: "/projects/gbemu.poster.jpg",
+    type: "video",
   },
   {
     title: "Rendr",
     description:
       "Agentic 3D design system that converts natural language into manufacturable CAD models.",
     link: "https://devpost.com/software/rendr",
-    preview: "/projects/rendr.mp4",
+    preview: "/projects/rendr.thumb.mp4",
+    poster: "/projects/rendr.poster.jpg",
     type: "video",
   },
   {
@@ -55,7 +56,8 @@ export const projects: Project[] = [
     title: "Game of Life",
     description: "Conway's Game Of Life cellular automata in Raylib.",
     link: "https://github.com/KushalPraja/raylib_game_of_life",
-    preview: "/projects/game_of_life.mp4",
+    preview: "/projects/game_of_life.thumb.mp4",
+    poster: "/projects/game_of_life.poster.jpg",
     type: "video",
   },
   {
@@ -72,7 +74,8 @@ export const projects: Project[] = [
     description:
       "An opinionated screen recorder for recording beautiful demo videos.",
     link: "https://github.com/KushalPraja/orb_recorder",
-    preview: "/projects/orb.mp4",
+    preview: "/projects/orb.thumb.mp4",
+    poster: "/projects/orb.poster.jpg",
     type: "video",
   },
   {
@@ -87,7 +90,8 @@ export const projects: Project[] = [
     title: "Particle Sim",
     description: "A simple particle simulator made using Raylib in C.",
     link: "https://github.com/KushalPraja/particle_sim",
-    preview: "/projects/particle_sim.mp4",
+    preview: "/projects/particle_sim.thumb.mp4",
+    poster: "/projects/particle_sim.poster.jpg",
     type: "video",
   },
   {

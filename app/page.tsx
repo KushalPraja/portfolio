@@ -7,6 +7,7 @@ import Header from "@/components/header";
 import FloatingKnot from "@/components/particles";
 import Footer from "@/components/footer";
 import TextScramble from "@/components/text-scramble";
+import LazyVideo from "@/components/lazy-video";
 
 const INITIAL = 4;
 
@@ -73,14 +74,10 @@ export default function Home() {
                 >
                   <div className={`aspect-[16/9] ${previewBg} overflow-hidden`}>
                     {p.type === "video" ? (
-                      <video
+                      <LazyVideo
                         src={p.preview}
                         poster={p.poster}
-                        autoPlay
-                        muted
-                        loop
-                        playsInline
-                        preload="none"
+                        title={p.title}
                         className="w-full h-full object-cover"
                       />
                     ) : (

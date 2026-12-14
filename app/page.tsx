@@ -6,8 +6,7 @@ import { projects } from "@/lib/projects";
 import Header from "@/components/header";
 import FloatingKnot from "@/components/particles";
 import Footer from "@/components/footer";
-import TextScramble from "@/components/text-scramble";
-import LazyVideo from "@/components/lazy-video";
+import Typewriter from "@/components/typewriter";import LazyVideo from "@/components/lazy-video";
 
 const INITIAL = 4;
 
@@ -33,14 +32,23 @@ export default function Home() {
         <div className="max-w-2xl w-full space-y-5">
           <div className="space-y-2">
             <FloatingKnot className="mb-2" />
-            <TextScramble
-              text="hi, i'm kushal "
+            <Typewriter
+              text="hi, i'm kushal"
+              speed={120}
+              outro={[
+                { text: "...", erase: true },
+                { text: " :)", erase: true },
+              ]}
               className={`text-3xl font-bold tracking-tight ${textPrimary}`}
             />
           </div>
 
           <p className={`text-base leading-relaxed ${textSecondary}`}>
-            a computer engineering student interested in building software that interacts with the physical world, with a focus on{" "}
+            a computer engineering student{" "}
+            <a href="https://uwaterloo.ca/" target="_blank" rel="noopener noreferrer" className={`${textPrimary} ${accentHover} transition-colors duration-200 animate-underline`}>
+              @uwaterloo
+            </a>
+            {" "}interested in building software that interacts with the physical world, with a focus on{" "}
             <span className={accent}>robotics</span>, <span className={accent}>AI/ML</span>, and{" "}
             <span className={accent}>distributed systems</span>.
           </p>

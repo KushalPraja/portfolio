@@ -13,7 +13,7 @@ export const projects: Project[] = [
     description:
     "Control physical robots through natural hand gestures using AR glasses.",
     link: "https://github.com/KushalPraja/kenesis",
-    preview: "/projects/kenesis.png",
+    preview: "/projects/kenesis.jpg",
     type: "image",
   },
   {
